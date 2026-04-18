@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['TASIT', 'INSAN', 'UAP', 'UAI']
+
+roboflow:
+  workspace: mustafa-aydin-evsgf
+  project: teknofest_2026_havacilik_yz
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mustafa-aydin-evsgf/teknofest_2026_havacilik_yz/dataset/4
